@@ -101,8 +101,8 @@
         ]
       }
     </script>
-    <script type="module" crossorigin src="./assets/index-Cl5UPnS2.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DlQc_R4g.css">
+    <script type="module" crossorigin src="./assets/index-KKM2YEj2.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DgUWilkA.css">
   </head>
 
   <body>
@@ -145,7 +145,15 @@
           <span class="intro-reveal__disciplines">Таро · Оракулы · Матрица Души</span>
         </p>
         <p class="intro-reveal__phrase">Вы здесь — не случайно!</p>
-        <p class="intro-reveal__hint">Нажмите в любом месте или прокрутите</p>
+        <div class="intro-reveal__action">
+          <button id="intro-enter-btn" type="button" class="intro-reveal__btn">
+            <span>Войти</span>
+            <svg viewBox="0 0 20 20" width="15" height="15" fill="none" aria-hidden="true">
+              <path d="M4.5 10H15.5M11.5 6L15.5 10L11.5 14" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+          <p class="intro-reveal__hint">Нажмите в любом месте или дождитесь открытия</p>
+        </div>
       </div>
     </div>
 
@@ -1209,11 +1217,15 @@
               </h3>
               <div id="faq-panel-5" class="faq-panel" role="region" aria-labelledby="faq-btn-5">
                 <div class="faq-panel__body">
+                  <p>Из уважения к этике и вашему благополучию я не работаю со следующими темами:</p>
+                  <ul class="faq-panel__list">
+                    <li>с вопросами о смерти и сроках жизни;</li>
+                    <li>с медицинскими диагнозами и назначением лечения (карты не заменяют врачей и юристов);</li>
+                    <li>с фаталистичными «приговорами» и запугиванием;</li>
+                    <li>с запросами на манипуляцию чужой волей.</li>
+                  </ul>
                   <p>
-                    Из уважения к этике и вашему благополучию я не ставлю медицинских
-                    диагнозов, не заменяю врачей и юристов, не даю фаталистичных «приговоров»
-                    и не работаю с запросами на манипуляцию чужой волей. Таро и Матрица Души —
-                    это инструменты ясности, самопонимания и зрелого выбора.
+                    Таро и Матрица Души — это инструменты ясности, самопонимания и зрелого выбора.
                   </p>
                 </div>
               </div>
@@ -1267,18 +1279,18 @@
               <div class="email-box" aria-label="Электронная почта для связи">
                 <span class="email-box__label">Если удобнее написать на почту:</span>
                 <div class="email-box__controls">
-                  <button
+                  <a
                     id="email-open-btn"
-                    type="button"
+                    href="#contact"
                     class="email-box__address"
-                    aria-label="Открыть почтовый клиент для связи с Энайей"
+                    aria-label="Написать Энайе на электронную почту"
                   >
                     <svg viewBox="0 0 24 24" width="16" height="16" fill="none" aria-hidden="true">
                       <rect x="3.5" y="5.5" width="17" height="13" rx="2" stroke="currentColor" stroke-width="1.35" />
                       <path d="M4.5 7L12 12.5L19.5 7" stroke="currentColor" stroke-width="1.35" stroke-linejoin="round" />
                     </svg>
                     <span id="email-display">Загрузка адреса...</span>
-                  </button>
+                  </a>
                   <button
                     id="email-copy-btn"
                     type="button"
